@@ -1,0 +1,8 @@
+ Class=>A
+ Type=>SHV-121
+ Protein=>BAI65841
+ Source=>Klebsiella pneumoniae subsp. pneumoniae
+ Country=>India
+ Status=>complete 
+ Nucleotide=>AB538449
+ Nuclelotide Sequence=>

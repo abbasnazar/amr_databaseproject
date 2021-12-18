@@ -1,0 +1,8 @@
+ Class=>D
+ Type=>OXA-129
+ Protein=>CAP69660
+ Source=>Salmonella enterica subsp. enterica serovar Bredeney
+ Country=>Brazil
+ Status=>
+ Nucleotide=>AM932669
+ Nuclelotide Sequence=>

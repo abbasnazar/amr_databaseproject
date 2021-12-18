@@ -1,0 +1,8 @@
+ Class=>A
+ Type=>SHV-31
+ Protein=>AAP33454
+ Source=>Klebsiella pneumoniae
+ Country=>Italy
+ Status=>complete 
+ Nucleotide=>AY277255
+ Nuclelotide Sequence=>

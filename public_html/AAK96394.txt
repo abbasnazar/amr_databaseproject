@@ -1,0 +1,8 @@
+ Class=>A
+ Type=>CARB-1
+ Protein=>AAK96394
+ Source=>Pseudomonas aeruginosa
+ Country=>Australia
+ Status=>complete
+ Nucleotide=>AF313471
+ Nuclelotide Sequence=>

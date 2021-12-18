@@ -1,0 +1,6 @@
+    
+Process time: 4.3 sec.
+Number of sequence in database: 133.
+Number of hits: 0.
+
+   

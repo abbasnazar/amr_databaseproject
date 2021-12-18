@@ -1,0 +1,8 @@
+ Class=>D
+ Type=>OXA-78
+ Protein=>AAW81358
+ Source=>Acinetobacter baumannii
+ Country=>Scotland
+ Status=>complete 
+ Nucleotide=>AY862132
+ Nuclelotide Sequence=>

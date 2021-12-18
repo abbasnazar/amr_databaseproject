@@ -1,0 +1,8 @@
+ Class=>D
+ Type=>OXA-22
+ Protein=>AAD12233
+ Source=>Ralstonia pickettii
+ Country=>France
+ Status=>complete 
+ Nucleotide=>AF064820
+ Nuclelotide Sequence=>

@@ -1,0 +1,9 @@
+ Class=>B
+ Type=>IMP -1
+ Genome=>plasmid 
+ Genome Name=>pK27AT 
+ Source=>Klebsiella oxytoca
+ Country=>Japan
+ Status=>partial 
+ Nucleotide=>AB469046
+ Nuclelotide Sequence=>

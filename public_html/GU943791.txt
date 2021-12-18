@@ -1,0 +1,9 @@
+ Class=>D
+ Type=>OXA-30
+ Genome=>plasmid 
+ Genome Name=>pNMDHA 
+ Source=>Klebsiella pneumoniae
+ Country=>France
+ Status=>partial
+ Nucleotide=>GU943791
+ Nuclelotide Sequence=>

@@ -1,0 +1,8 @@
+ Class=>B
+ Type=>NDM-1
+ Protein=>AEX57306
+ Source=>Enterobacter cloacae
+ Country=>India
+ Status=>Partial
+ Nucleotide=>JN860195
+ Nuclelotide Sequence=>TGGTTTGGCGATCTGGTTTTCCGCCAGCTCGCACCGAATGTCTGGCAGCACACTTCCTATCTCGACATGC

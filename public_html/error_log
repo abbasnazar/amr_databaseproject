@@ -1,0 +1,222 @@
+[23-Oct-2012 01:51:37] PHP Warning:  mysqli_connect() [<a href='function.mysqli-connect'>function.mysqli-connect</a>]: (28000/1045): Access denied for user 'root'@'localhost' (using password: YES) in /home/bladcoin/public_html/Config.php on line 3
+[23-Oct-2012 02:04:35] PHP Warning:  mysqli_connect() [<a href='function.mysqli-connect'>function.mysqli-connect</a>]: (28000/1045): Access denied for user 'root'@'localhost' (using password: YES) in /home/bladcoin/public_html/Config.php on line 3
+[23-Oct-2012 02:04:53] PHP Warning:  mysqli_connect() [<a href='function.mysqli-connect'>function.mysqli-connect</a>]: (28000/1045): Access denied for user 'root'@'localhost' (using password: YES) in /home/bladcoin/public_html/Config.php on line 3
+[23-Oct-2012 02:11:16] PHP Warning:  mysqli_connect() [<a href='function.mysqli-connect'>function.mysqli-connect</a>]: (28000/1045): Access denied for user 'root'@'localhost' (using password: YES) in /home/bladcoin/public_html/Config.php on line 3
+[23-Oct-2012 02:29:53] PHP Warning:  mysqli_connect() [<a href='function.mysqli-connect'>function.mysqli-connect</a>]: (28000/1045): Access denied for user 'root'@'localhost' (using password: YES) in /home/bladcoin/public_html/Config.php on line 3
+[08-Nov-2012 01:10:50] PHP Warning:  include(config.php) [<a href='function.include'>function.include</a>]: failed to open stream: No such file or directory in /home/bladcoin/public_html/pdbs_view.php on line 221
+[08-Nov-2012 01:10:50] PHP Warning:  include(config.php) [<a href='function.include'>function.include</a>]: failed to open stream: No such file or directory in /home/bladcoin/public_html/pdbs_view.php on line 221
+[08-Nov-2012 01:10:50] PHP Warning:  include() [<a href='function.include'>function.include</a>]: Failed opening 'config.php' for inclusion (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/bladcoin/public_html/pdbs_view.php on line 221
+[08-Nov-2012 01:10:50] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/bladcoin/public_html/pdbs_view.php on line 231
+[19-Nov-2012 01:08:26] PHP Warning:  include(config.php) [<a href='function.include'>function.include</a>]: failed to open stream: No such file or directory in /home/bladcoin/public_html/pdbs_view.php on line 221
+[19-Nov-2012 01:08:26] PHP Warning:  include(config.php) [<a href='function.include'>function.include</a>]: failed to open stream: No such file or directory in /home/bladcoin/public_html/pdbs_view.php on line 221
+[19-Nov-2012 01:08:26] PHP Warning:  include() [<a href='function.include'>function.include</a>]: Failed opening 'config.php' for inclusion (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/bladcoin/public_html/pdbs_view.php on line 221
+[19-Nov-2012 01:08:26] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/bladcoin/public_html/pdbs_view.php on line 231
+[19-Nov-2012 01:08:34] PHP Warning:  include(config.php) [<a href='function.include'>function.include</a>]: failed to open stream: No such file or directory in /home/bladcoin/public_html/pdbs_view.php on line 221
+[19-Nov-2012 01:08:34] PHP Warning:  include(config.php) [<a href='function.include'>function.include</a>]: failed to open stream: No such file or directory in /home/bladcoin/public_html/pdbs_view.php on line 221
+[19-Nov-2012 01:08:34] PHP Warning:  include() [<a href='function.include'>function.include</a>]: Failed opening 'config.php' for inclusion (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/bladcoin/public_html/pdbs_view.php on line 221
+[19-Nov-2012 01:08:34] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/bladcoin/public_html/pdbs_view.php on line 231
+[19-Nov-2012 01:56:15] PHP Parse error:  syntax error, unexpected $end in /home/bladcoin/public_html/code1.php on line 2169
+[10-Dec-2012 00:47:04] PHP Warning:  session_start() [<a href='function.session-start'>function.session-start</a>]: Cannot send session cache limiter - headers already sent (output started at /home/bladcoin/public_html/deck.php:1) in /home/bladcoin/public_html/deck.php on line 19
+[10-Dec-2012 00:51:50] PHP Warning:  session_start() [<a href='function.session-start'>function.session-start</a>]: Cannot send session cache limiter - headers already sent (output started at /home/bladcoin/public_html/blast_seq.php:2) in /home/bladcoin/public_html/blast_seq.php on line 3
+[12-Mar-2013 05:31:00] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/bladcoin/public_html/showResults1.php on line 331
+[12-Mar-2013 05:31:00] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/bladcoin/public_html/showResults1.php on line 340
+[12-Mar-2013 05:31:00] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/bladcoin/public_html/showResults1.php on line 501
+[12-Mar-2013 06:10:44] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/bladcoin/public_html/showResults1.php on line 331
+[12-Mar-2013 06:10:44] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/bladcoin/public_html/showResults1.php on line 340
+[12-Mar-2013 06:10:44] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/bladcoin/public_html/showResults1.php on line 501
+[12-Mar-2013 06:19:17] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/bladcoin/public_html/showResults1.php on line 331
+[12-Mar-2013 06:19:17] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/bladcoin/public_html/showResults1.php on line 340
+[12-Mar-2013 06:19:17] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/bladcoin/public_html/showResults1.php on line 501
+[12-Mar-2013 06:27:57] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/bladcoin/public_html/showResults1.php on line 331
+[12-Mar-2013 06:27:57] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/bladcoin/public_html/showResults1.php on line 340
+[12-Mar-2013 06:27:57] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/bladcoin/public_html/showResults1.php on line 501
+[12-Mar-2013 06:28:47] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/bladcoin/public_html/showResults1.php on line 331
+[12-Mar-2013 06:28:47] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/bladcoin/public_html/showResults1.php on line 340
+[12-Mar-2013 06:28:47] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/bladcoin/public_html/showResults1.php on line 501
+[12-Mar-2013 06:31:36] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/bladcoin/public_html/showResults1.php on line 331
+[12-Mar-2013 06:31:36] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/bladcoin/public_html/showResults1.php on line 340
+[12-Mar-2013 06:31:36] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/bladcoin/public_html/showResults1.php on line 501
+[12-Mar-2013 06:32:10] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/bladcoin/public_html/showResults1.php on line 331
+[12-Mar-2013 06:32:10] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/bladcoin/public_html/showResults1.php on line 340
+[12-Mar-2013 06:32:10] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/bladcoin/public_html/showResults1.php on line 501
+[21-Mar-2013 06:45:26] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/bladcoin/public_html/captcha.php:2) in /home/bladcoin/public_html/captcha.php on line 18
+[21-Mar-2013 06:45:36] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/bladcoin/public_html/captcha.php:2) in /home/bladcoin/public_html/captcha.php on line 18
+[21-Mar-2013 06:45:43] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/bladcoin/public_html/captcha.php:2) in /home/bladcoin/public_html/captcha.php on line 18
+[10-May-2013 06:46:14] PHP Warning:  Unexpected character in input:  ''' (ASCII=39) state=1 in /home/bladcoin/public_html/export_sequence.php on line 3
+[11-May-2013 02:37:39] PHP Warning:  include(AAQ94057.txt.txt) [<a href='function.include'>function.include</a>]: failed to open stream: No such file or directory in /home/bladcoin/public_html/export_sequence.php on line 28
+[11-May-2013 02:37:39] PHP Warning:  include(AAQ94057.txt.txt) [<a href='function.include'>function.include</a>]: failed to open stream: No such file or directory in /home/bladcoin/public_html/export_sequence.php on line 28
+[11-May-2013 02:37:39] PHP Warning:  include() [<a href='function.include'>function.include</a>]: Failed opening 'AAQ94057.txt.txt' for inclusion (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/bladcoin/public_html/export_sequence.php on line 28
+[11-May-2013 02:38:44] PHP Warning:  include(BAC81970.txt.txt) [<a href='function.include'>function.include</a>]: failed to open stream: No such file or directory in /home/bladcoin/public_html/export_sequence.php on line 28
+[11-May-2013 02:38:44] PHP Warning:  include(BAC81970.txt.txt) [<a href='function.include'>function.include</a>]: failed to open stream: No such file or directory in /home/bladcoin/public_html/export_sequence.php on line 28
+[11-May-2013 02:38:44] PHP Warning:  include() [<a href='function.include'>function.include</a>]: Failed opening 'BAC81970.txt.txt' for inclusion (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/bladcoin/public_html/export_sequence.php on line 28
+[13-Dec-2013 01:00:25] PHP Warning:  include(counter.php) [<a href='function.include'>function.include</a>]: failed to open stream: No such file or directory in /home/bladcoin/public_html/index.php on line 7
+[13-Dec-2013 01:00:25] PHP Warning:  include(counter.php) [<a href='function.include'>function.include</a>]: failed to open stream: No such file or directory in /home/bladcoin/public_html/index.php on line 7
+[13-Dec-2013 01:00:25] PHP Warning:  include() [<a href='function.include'>function.include</a>]: Failed opening 'counter.php' for inclusion (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/bladcoin/public_html/index.php on line 7
+[13-Dec-2013 01:00:25] PHP Fatal error:  Call to undefined function  addinfo() in /home/bladcoin/public_html/index.php on line 8
+[28-Jan-2014 06:40:04] PHP Parse error:  syntax error, unexpected '}' in /home/bladcoin/public_html/counter.php on line 45
+[25-Jan-2019 11:48:56 Etc/GMT] PHP Notice:  Undefined index: protein in /home/bladcoin/public_html/deck.php on line 6
+[31-Jan-2019 05:35:15 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[31-Jan-2019 05:35:15 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[31-Jan-2019 10:30:08 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[31-Jan-2019 10:30:08 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[11-Feb-2019 07:03:16 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[11-Feb-2019 07:03:16 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[11-Feb-2019 07:27:54 Etc/GMT] PHP Notice:  Undefined index: keyword in /home/bladcoin/public_html/showResults1.php on line 314
+[11-Feb-2019 07:27:54 Etc/GMT] PHP Notice:  Undefined index: keyword in /home/bladcoin/public_html/showResults1.php on line 460
+[12-Feb-2019 05:33:45 Etc/GMT] PHP Notice:  Undefined index: keyword in /home/bladcoin/public_html/showResults1.php on line 314
+[12-Feb-2019 05:33:46 Etc/GMT] PHP Notice:  Undefined index: keyword in /home/bladcoin/public_html/showResults1.php on line 460
+[13-Feb-2019 10:48:01 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[13-Feb-2019 10:48:01 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[13-Feb-2019 11:06:05 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[13-Feb-2019 11:06:05 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[05-Mar-2019 06:14:45 Etc/GMT] PHP Notice:  Undefined index: protein in /home/bladcoin/public_html/deck.php on line 6
+[10-Mar-2019 03:17:19 Etc/GMT] PHP Notice:  Undefined index: txtsr in /home/bladcoin/public_html/testx.php on line 5
+[10-Mar-2019 03:17:20 Etc/GMT] PHP Notice:  Undefined index: keyword in /home/bladcoin/public_html/showResults1.php on line 314
+[10-Mar-2019 03:17:20 Etc/GMT] PHP Notice:  Undefined index: keyword in /home/bladcoin/public_html/showResults1.php on line 460
+[10-Mar-2019 03:57:38 Etc/GMT] PHP Notice:  Undefined index: C1 in /home/bladcoin/public_html/Tesg.php on line 5
+[10-Mar-2019 03:57:38 Etc/GMT] PHP Notice:  Undefined index: C5 in /home/bladcoin/public_html/Tesg.php on line 6
+[10-Mar-2019 03:57:38 Etc/GMT] PHP Notice:  Undefined index: C3 in /home/bladcoin/public_html/Tesg.php on line 7
+[10-Mar-2019 03:57:38 Etc/GMT] PHP Notice:  Undefined index: C2 in /home/bladcoin/public_html/Tesg.php on line 8
+[10-Mar-2019 03:59:25 Etc/GMT] PHP Notice:  Undefined index: protein in /home/bladcoin/public_html/deck.php on line 6
+[10-Mar-2019 04:00:19 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/dl.php on line 27
+[10-Mar-2019 04:00:19 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/dl.php on line 31
+[10-Mar-2019 04:02:01 Etc/GMT] PHP Notice:  Undefined index: protein in /home/bladcoin/public_html/deck.php on line 6
+[10-Mar-2019 04:02:25 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/dl.php on line 27
+[10-Mar-2019 04:02:25 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/dl.php on line 31
+[18-Mar-2019 16:29:34 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[18-Mar-2019 16:29:34 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[31-Mar-2019 09:55:48 Etc/GMT] PHP Notice:  Undefined index: CR2 in /home/bladcoin/public_html/resistemp.php on line 8
+[05-Apr-2019 05:59:33 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[05-Apr-2019 05:59:33 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[05-Apr-2019 06:36:51 Etc/GMT] PHP Notice:  Undefined index: protein in /home/bladcoin/public_html/deck.php on line 6
+[10-Apr-2019 05:19:46 Etc/GMT] PHP Notice:  Undefined index: protein in /home/bladcoin/public_html/deck.php on line 6
+[11-Apr-2019 04:35:47 Etc/GMT] PHP Notice:  Undefined index: CL in /home/bladcoin/public_html/showresis.php on line 304
+[11-Apr-2019 04:35:47 Etc/GMT] PHP Notice:  Undefined index: TY in /home/bladcoin/public_html/showresis.php on line 305
+[11-Apr-2019 04:35:47 Etc/GMT] PHP Notice:  Undefined index: RE in /home/bladcoin/public_html/showresis.php on line 306
+[11-Apr-2019 04:35:47 Etc/GMT] PHP Notice:  Undefined index: NM in /home/bladcoin/public_html/showresis.php on line 307
+[11-Apr-2019 04:42:14 Etc/GMT] PHP Notice:  Undefined index: C1 in /home/bladcoin/public_html/resistemp.php on line 5
+[11-Apr-2019 04:42:14 Etc/GMT] PHP Notice:  Undefined index: C5 in /home/bladcoin/public_html/resistemp.php on line 6
+[11-Apr-2019 04:42:14 Etc/GMT] PHP Notice:  Undefined index: CR2 in /home/bladcoin/public_html/resistemp.php on line 8
+[11-Apr-2019 05:00:15 Etc/GMT] PHP Notice:  Undefined index: nu_sequence in /home/bladcoin/public_html/export_sequence1.php on line 24
+[11-Apr-2019 05:00:16 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[11-Apr-2019 05:00:16 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[11-Apr-2019 10:44:35 Etc/GMT] PHP Notice:  Undefined index: protein in /home/bladcoin/public_html/deck.php on line 6
+[22-Apr-2019 10:51:03 Etc/GMT] PHP Notice:  Undefined index: keyword in /home/bladcoin/public_html/showResults1.php on line 314
+[22-Apr-2019 10:51:03 Etc/GMT] PHP Notice:  Undefined index: page in /home/bladcoin/public_html/showResults1.php on line 346
+[22-Apr-2019 10:51:03 Etc/GMT] PHP Notice:  Undefined index: keyword in /home/bladcoin/public_html/showResults1.php on line 460
+[25-Apr-2019 06:33:24 Etc/GMT] PHP Notice:  Undefined index: C1 in /home/bladcoin/public_html/Tesg.php on line 5
+[25-Apr-2019 06:33:24 Etc/GMT] PHP Notice:  Undefined index: C5 in /home/bladcoin/public_html/Tesg.php on line 6
+[25-Apr-2019 06:33:24 Etc/GMT] PHP Notice:  Undefined index: C3 in /home/bladcoin/public_html/Tesg.php on line 7
+[25-Apr-2019 06:33:24 Etc/GMT] PHP Notice:  Undefined index: C2 in /home/bladcoin/public_html/Tesg.php on line 8
+[26-Apr-2019 06:29:02 Etc/GMT] PHP Notice:  Undefined index: class in /home/bladcoin/public_html/genomeresults.php on line 303
+[26-Apr-2019 06:29:02 Etc/GMT] PHP Notice:  Undefined index: country in /home/bladcoin/public_html/genomeresults.php on line 304
+[26-Apr-2019 06:29:02 Etc/GMT] PHP Notice:  Undefined index: subtype in /home/bladcoin/public_html/genomeresults.php on line 305
+[26-Apr-2019 06:29:02 Etc/GMT] PHP Notice:  Undefined index: genome in /home/bladcoin/public_html/genomeresults.php on line 306
+[26-Apr-2019 06:35:46 Etc/GMT] PHP Notice:  Undefined index: class in /home/bladcoin/public_html/genomeresults.php on line 303
+[26-Apr-2019 06:35:46 Etc/GMT] PHP Notice:  Undefined index: country in /home/bladcoin/public_html/genomeresults.php on line 304
+[26-Apr-2019 06:35:46 Etc/GMT] PHP Notice:  Undefined index: subtype in /home/bladcoin/public_html/genomeresults.php on line 305
+[26-Apr-2019 06:35:46 Etc/GMT] PHP Notice:  Undefined index: genome in /home/bladcoin/public_html/genomeresults.php on line 306
+[26-Apr-2019 06:35:46 Etc/GMT] PHP Notice:  Undefined index: page in /home/bladcoin/public_html/genomeresults.php on line 375
+[29-Apr-2019 06:23:43 Etc/GMT] PHP Notice:  Undefined index: class in /home/bladcoin/public_html/showResults.php on line 314
+[29-Apr-2019 06:23:43 Etc/GMT] PHP Notice:  Undefined index: source in /home/bladcoin/public_html/showResults.php on line 315
+[29-Apr-2019 06:23:43 Etc/GMT] PHP Notice:  Undefined index: country in /home/bladcoin/public_html/showResults.php on line 316
+[29-Apr-2019 06:23:43 Etc/GMT] PHP Notice:  Undefined index: subtype in /home/bladcoin/public_html/showResults.php on line 317
+[29-Apr-2019 06:23:43 Etc/GMT] PHP Notice:  Undefined index: vart in /home/bladcoin/public_html/showResults.php on line 318
+[02-May-2019 12:14:57 Etc/GMT] PHP Notice:  Undefined index: CR2 in /home/bladcoin/public_html/resistemp.php on line 8
+[06-May-2019 10:14:12 Etc/GMT] PHP Notice:  Undefined index: class in /home/bladcoin/public_html/genomeresults.php on line 303
+[06-May-2019 10:14:12 Etc/GMT] PHP Notice:  Undefined index: country in /home/bladcoin/public_html/genomeresults.php on line 304
+[06-May-2019 10:14:12 Etc/GMT] PHP Notice:  Undefined index: subtype in /home/bladcoin/public_html/genomeresults.php on line 305
+[06-May-2019 10:14:12 Etc/GMT] PHP Notice:  Undefined index: genome in /home/bladcoin/public_html/genomeresults.php on line 306
+[10-May-2019 03:19:26 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[10-May-2019 03:19:26 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[18-May-2019 12:30:10 Etc/GMT] PHP Notice:  Undefined index: CR2 in /home/bladcoin/public_html/resistemp.php on line 8
+[21-May-2019 10:58:42 Etc/GMT] PHP Notice:  Undefined index: C5 in /home/bladcoin/public_html/resistemp.php on line 6
+[21-May-2019 10:58:42 Etc/GMT] PHP Notice:  Undefined index: CR2 in /home/bladcoin/public_html/resistemp.php on line 8
+[25-May-2019 13:48:52 Etc/GMT] PHP Notice:  Undefined index: protein in /home/bladcoin/public_html/deck.php on line 6
+[25-May-2019 13:51:50 Etc/GMT] PHP Notice:  Undefined index: protein in /home/bladcoin/public_html/deck.php on line 6
+[29-May-2019 15:20:27 Etc/GMT] PHP Notice:  Undefined index: protein in /home/bladcoin/public_html/deck.php on line 6
+[29-May-2019 15:24:03 Etc/GMT] PHP Notice:  Undefined index: protein in /home/bladcoin/public_html/deck.php on line 6
+[29-May-2019 15:26:07 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[29-May-2019 15:26:07 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[29-May-2019 15:26:20 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[29-May-2019 15:26:20 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[29-May-2019 15:26:45 Etc/GMT] PHP Notice:  Undefined index: protein in /home/bladcoin/public_html/deck.php on line 6
+[08-Jun-2019 04:13:24 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[08-Jun-2019 04:13:24 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[10-Jun-2019 11:58:00 Etc/GMT] PHP Notice:  Undefined index: protein in /home/bladcoin/public_html/deck.php on line 6
+[10-Jun-2019 11:58:09 Etc/GMT] PHP Notice:  Undefined index: protein in /home/bladcoin/public_html/deck.php on line 6
+[10-Jun-2019 12:50:15 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[10-Jun-2019 12:50:15 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[10-Jun-2019 12:50:26 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[10-Jun-2019 12:50:26 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[10-Jun-2019 12:51:42 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[10-Jun-2019 12:51:42 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[10-Jun-2019 13:23:23 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[10-Jun-2019 13:23:23 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[10-Jun-2019 13:23:29 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[10-Jun-2019 13:23:29 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[10-Jun-2019 13:37:24 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[10-Jun-2019 13:37:24 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[10-Jun-2019 13:37:28 Etc/GMT] PHP Notice:  Undefined index: class in /home/bladcoin/public_html/showResults.php on line 314
+[10-Jun-2019 13:37:28 Etc/GMT] PHP Notice:  Undefined index: source in /home/bladcoin/public_html/showResults.php on line 315
+[10-Jun-2019 13:37:28 Etc/GMT] PHP Notice:  Undefined index: country in /home/bladcoin/public_html/showResults.php on line 316
+[10-Jun-2019 13:37:28 Etc/GMT] PHP Notice:  Undefined index: subtype in /home/bladcoin/public_html/showResults.php on line 317
+[10-Jun-2019 13:37:28 Etc/GMT] PHP Notice:  Undefined index: vart in /home/bladcoin/public_html/showResults.php on line 318
+[10-Jun-2019 13:37:31 Etc/GMT] PHP Notice:  Undefined index: class in /home/bladcoin/public_html/showResults.php on line 314
+[10-Jun-2019 13:37:31 Etc/GMT] PHP Notice:  Undefined index: source in /home/bladcoin/public_html/showResults.php on line 315
+[10-Jun-2019 13:37:31 Etc/GMT] PHP Notice:  Undefined index: country in /home/bladcoin/public_html/showResults.php on line 316
+[10-Jun-2019 13:37:31 Etc/GMT] PHP Notice:  Undefined index: subtype in /home/bladcoin/public_html/showResults.php on line 317
+[10-Jun-2019 13:37:31 Etc/GMT] PHP Notice:  Undefined index: vart in /home/bladcoin/public_html/showResults.php on line 318
+[10-Jun-2019 13:37:50 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[10-Jun-2019 13:37:50 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[10-Jun-2019 13:59:29 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[10-Jun-2019 13:59:29 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[10-Jun-2019 13:59:38 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[10-Jun-2019 13:59:38 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[10-Jun-2019 13:59:53 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[10-Jun-2019 13:59:53 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[10-Jun-2019 14:10:59 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[10-Jun-2019 14:10:59 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[10-Jun-2019 14:11:35 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[10-Jun-2019 14:11:35 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[10-Jun-2019 14:11:35 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[10-Jun-2019 14:11:35 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[10-Jun-2019 14:13:48 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[10-Jun-2019 14:13:48 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[10-Jun-2019 14:14:06 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[10-Jun-2019 14:14:06 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[10-Jun-2019 14:17:16 Etc/GMT] PHP Notice:  Undefined index: nu_sequence in /home/bladcoin/public_html/export_sequence1.php on line 24
+[10-Jun-2019 14:20:12 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 27
+[10-Jun-2019 14:20:12 Etc/GMT] PHP Deprecated:  Function eregi() is deprecated in /home/bladcoin/public_html/download.php on line 31
+[12-Jun-2019 16:07:53 Etc/GMT] PHP Notice:  Undefined index: CR2 in /home/bladcoin/public_html/resistemp.php on line 8
+[13-Jun-2019 13:01:05 Etc/GMT] PHP Notice:  Undefined index: C1 in /home/bladcoin/public_html/resistemp.php on line 5
+[13-Jun-2019 13:01:05 Etc/GMT] PHP Notice:  Undefined index: C5 in /home/bladcoin/public_html/resistemp.php on line 6
+[13-Jun-2019 13:01:05 Etc/GMT] PHP Notice:  Undefined index: CR2 in /home/bladcoin/public_html/resistemp.php on line 8
+[22-Jun-2019 05:21:29 Etc/GMT] PHP Notice:  Undefined index: class in /home/bladcoin/public_html/genomeresults.php on line 303
+[22-Jun-2019 05:21:29 Etc/GMT] PHP Notice:  Undefined index: country in /home/bladcoin/public_html/genomeresults.php on line 304
+[22-Jun-2019 05:21:29 Etc/GMT] PHP Notice:  Undefined index: subtype in /home/bladcoin/public_html/genomeresults.php on line 305
+[22-Jun-2019 05:21:29 Etc/GMT] PHP Notice:  Undefined index: genome in /home/bladcoin/public_html/genomeresults.php on line 306
+[22-Jun-2019 05:21:45 Etc/GMT] PHP Notice:  Undefined index: class in /home/bladcoin/public_html/genomeresults.php on line 303
+[22-Jun-2019 05:21:45 Etc/GMT] PHP Notice:  Undefined index: country in /home/bladcoin/public_html/genomeresults.php on line 304
+[22-Jun-2019 05:21:45 Etc/GMT] PHP Notice:  Undefined index: subtype in /home/bladcoin/public_html/genomeresults.php on line 305
+[22-Jun-2019 05:21:45 Etc/GMT] PHP Notice:  Undefined index: genome in /home/bladcoin/public_html/genomeresults.php on line 306
+[22-Jun-2019 05:21:57 Etc/GMT] PHP Notice:  Undefined index: class in /home/bladcoin/public_html/genomeresults.php on line 303
+[22-Jun-2019 05:21:57 Etc/GMT] PHP Notice:  Undefined index: country in /home/bladcoin/public_html/genomeresults.php on line 304
+[22-Jun-2019 05:21:57 Etc/GMT] PHP Notice:  Undefined index: subtype in /home/bladcoin/public_html/genomeresults.php on line 305
+[22-Jun-2019 05:21:57 Etc/GMT] PHP Notice:  Undefined index: genome in /home/bladcoin/public_html/genomeresults.php on line 306
+[22-Jun-2019 05:22:13 Etc/GMT] PHP Notice:  Undefined index: class in /home/bladcoin/public_html/genomeresults.php on line 303
+[22-Jun-2019 05:22:13 Etc/GMT] PHP Notice:  Undefined index: country in /home/bladcoin/public_html/genomeresults.php on line 304
+[22-Jun-2019 05:22:13 Etc/GMT] PHP Notice:  Undefined index: subtype in /home/bladcoin/public_html/genomeresults.php on line 305
+[22-Jun-2019 05:22:13 Etc/GMT] PHP Notice:  Undefined index: genome in /home/bladcoin/public_html/genomeresults.php on line 306
+[22-Jun-2019 05:49:23 Etc/GMT] PHP Notice:  Undefined index: protein in /home/bladcoin/public_html/deck.php on line 6
+[22-Jun-2019 08:15:35 Etc/GMT] PHP Notice:  Undefined index: class in /home/bladcoin/public_html/showResults.php on line 314
+[22-Jun-2019 08:15:35 Etc/GMT] PHP Notice:  Undefined index: source in /home/bladcoin/public_html/showResults.php on line 315
+[22-Jun-2019 08:15:35 Etc/GMT] PHP Notice:  Undefined index: country in /home/bladcoin/public_html/showResults.php on line 316
+[22-Jun-2019 08:15:35 Etc/GMT] PHP Notice:  Undefined index: subtype in /home/bladcoin/public_html/showResults.php on line 317
+[22-Jun-2019 08:15:35 Etc/GMT] PHP Notice:  Undefined index: vart in /home/bladcoin/public_html/showResults.php on line 318
+[22-Jun-2019 08:15:36 Etc/GMT] PHP Notice:  Undefined index: class in /home/bladcoin/public_html/showResults.php on line 314
+[22-Jun-2019 08:15:36 Etc/GMT] PHP Notice:  Undefined index: source in /home/bladcoin/public_html/showResults.php on line 315
+[22-Jun-2019 08:15:36 Etc/GMT] PHP Notice:  Undefined index: country in /home/bladcoin/public_html/showResults.php on line 316
+[22-Jun-2019 08:15:36 Etc/GMT] PHP Notice:  Undefined index: subtype in /home/bladcoin/public_html/showResults.php on line 317
+[22-Jun-2019 08:15:36 Etc/GMT] PHP Notice:  Undefined index: vart in /home/bladcoin/public_html/showResults.php on line 318
+[22-Jun-2019 08:15:36 Etc/GMT] PHP Notice:  Undefined index: page in /home/bladcoin/public_html/showResults.php on line 430

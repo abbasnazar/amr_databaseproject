@@ -1,0 +1,8 @@
+ Class=>B
+ Type=>NDM-2
+ Protein=>AEN92307
+ Source=>Acinetobacter baumannii
+ Country=>Israeli 
+ Status=>complete 
+ Nucleotide=>JF821215
+ Nuclelotide Sequence=>

@@ -1,0 +1,8 @@
+ Class=>A
+ Type=>SHV-108
+ Protein=>CAP58292
+ Source=>Klebsiella pneumoniae
+ Country=>PORTUGAL
+ Status=>complete 
+ Nucleotide=>AM922309
+ Nuclelotide Sequence=>

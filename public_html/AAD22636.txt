@@ -1,0 +1,8 @@
+ Class=>C
+ Type=>MIR-1
+ Protein=>AAD22636
+ Source=>Klebsiella pneumoniae
+ Country=>USA
+ Status=>complete 
+ Nucleotide=>M37839
+ Nuclelotide Sequence=>

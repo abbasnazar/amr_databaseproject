@@ -1,0 +1,8 @@
+ Class=>B
+ Type=>IMP-1
+ Protein=>AAL10407
+ Source=>Serratia marcescens
+ Country=>Australia
+ Status=>complete
+ Nucleotide=>AF416297
+ Nuclelotide Sequence=>GGATCCCAATCCACCGATCTGCAGCGCGATGCACTCATCGTCGCCGGCGTGAGTCCTGCACATCTCTACG

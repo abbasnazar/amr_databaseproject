@@ -1,0 +1,9 @@
+ Class=>B
+ Type=>VIM-7
+ Genome=>plasmid
+ Genome Name=>
+ Source=>Pseudomonas aeruginosa
+ Country=>USA
+ Status=>
+ Nucleotide=>AM778842
+ Nuclelotide Sequence=>

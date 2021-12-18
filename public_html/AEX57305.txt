@@ -1,0 +1,8 @@
+ Class=>B
+ Type=>NDM-1
+ Protein=>AEX57305 
+ Source=>Klebsiella pneumoniae
+ Country=>India
+ Status=>partial
+ Nucleotide=>JN860194
+ Nuclelotide Sequence=>GGTTTGGCGATCTGGTTTTCCGCCAGCTCGCACCGAATGTCTGGCAGCACACTTCCTATCTCGACATGCC

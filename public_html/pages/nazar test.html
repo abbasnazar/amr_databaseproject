@@ -1,0 +1,122 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+<title>BLAD ß-Lactmase Database:A widely circulated ß-Lactmases</title>
+<meta name="description" content="your description goes here">
+<meta name="keywords" content="your,keywords,goes,here">
+<script type="text/javascript">
+<!--
+function ShowObjectWithEffect(id, flag, effect, length, easing)
+{
+   var selector = '#' + id;
+   var options = {};
+   var index;
+   var directions = new Array();
+   directions[0] = "horizontal";
+   directions[1] = "vertical";
+   directions[2] = "left";
+   directions[3] = "right";
+   directions[4] = "up";
+   directions[5] = "down";
+   for (i=0; i<6; i++)
+   {
+      index = effect.indexOf(directions[i]);
+      if (index != -1)
+      {
+         options = { direction : directions[i] };
+         effect = effect.substring(0, index);
+      }
+   }
+   if ($(selector).css('visibility') == 'hidden')
+   {
+      $(selector).css('display', 'none');
+      $(selector).css('visibility', '');
+   }
+   if (effect == 'fade')
+   {
+      if (flag == 1)
+         $(selector).fadeIn(length);
+      else
+         $(selector).fadeOut(length);
+   }
+   else
+   {
+      if (typeof easing != 'undefined')
+      {
+         options.easing = easing;
+      }
+      if (flag == 1)
+         $(selector).show(effect, options, length);
+      else
+         $(selector).hide(effect, options, length);
+   }
+}
+//-->
+</script>
+<script type="text/javascript">
+
+  function validateSearch(theForm)
+  {
+  
+ var G1_selected = false;
+   for (i = 0; i < theForm.G2.length; i++)
+   {
+      if (theForm.G2[i].checked)
+         G1_selected = true;
+   }
+   if (!G1_selected)
+   {
+      alert("Please select category to search");
+	  return false;
+   }
+  
+ 
+  
+  if(theForm.C1.selectedIndex <0)
+  {
+    alert("Please select class to search");
+	theForm.C1.focus();
+	return false;
+  }
+  if(theForm.C5.selectedIndex <0)
+  {
+    alert("Please select type to search");
+	theForm.C5.focus();
+	return false;
+  }
+  if(theForm.C3.selectedIndex <0)
+  {
+    alert("Please select country to search");
+	theForm.C3.focus();
+	return false;
+  }
+   if(theForm.C2.selectedIndex <0)
+  {
+    alert("Please select genome to search");
+	theForm.C2.focus();
+	return false;
+  }
+  
+  return true;
+  
+  }
+  
+</script>
+
+<script type="text/javascript">
+$(document).ready(function()
+{
+   $("#jQueryButton1").button({ icons: {primary: 'ui-icon-triangle-1-e',secondary: 'ui-icon-triangle-1-e'} });
+});
+</script>
+</head>
+<body>
+<input type="radio" id="RadioButton4" name="G2" value="MT" style="position:absolute;left:29px;top:400px;z-index:32;" onClick="setvalue(this.value);" selected="true">
+<input type="radio" id="RadioButton3" name="G2" value="NM" style="position:absolute;left:124px;top:400px;z-index:33;" onClick="setvalue(this.value);">
+<div id="wb_Text16" style="position:absolute;left:50px;top:391px;width:69px;height:16px;background-color: transparent; z-index:34;">
+<span style="color:#000000;font-family:Arial;font-size:13px;"><strong>Metallo</strong></span></div>
+<div id="wb_Text17" style="position:absolute;left:146px;top:400px;width:136px;height:16px;z-index:35;">
+<span style="color:#000000;font-family:Arial;font-size:13px;"><strong>Non-Metallo</strong></span></div>
+</body>
+</html>

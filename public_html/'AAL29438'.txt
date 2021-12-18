@@ -1,0 +1,1 @@
+Class:AProtein:AAL29438Protein Link:http://www.ncbi.nlm.nih.gov/protein/16798380?report=genbank&log$=protalign&blast_rank=1&RID=A4HK79U001N

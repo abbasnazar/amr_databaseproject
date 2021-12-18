@@ -1,0 +1,596 @@
+#container
+{
+   width: 996px;
+       height: 910px;
+background-color: #c3d7f1d9;
+   position: relative;
+   margin-top: 0px;
+   margin-left: auto;
+   margin-right: auto;
+   text-align: left;
+}
+@media screen and (max-width: 992px)  {
+  #container {
+   width: 1042px;
+    height: 1100px;
+  }
+}
+body
+{
+   text-align: center;
+   margin: 0;
+   background-color: #4bb3a8;
+   background-image: url(../images/biotech.jpg);
+ /*  background-repeat: repeat-y;
+   background-position: center top;*/
+   color: #555555;
+}
+
+p, span, div, ol, ul, li, td, button, input, textarea, form
+{
+   margin: 0;
+   padding: 0;
+}
+a
+{
+   color: #0000FF;
+   outline: none;
+   text-decoration: underline;
+}
+a:visited
+{
+   color: #800080;
+}
+a:active
+{
+   color: #0000FF;
+}
+a:hover
+{
+   color: #376BAD;
+   text-decoration: underline;
+}
+#wb_Text2 
+{
+   background-color: transparent;
+   border: 0px #000000 solid;
+   padding: 0;
+}
+#wb_Text2 div
+{
+   text-align: left;
+}
+#wb_Text3 
+{
+   background-color: transparent;
+   border: 0px #000000 solid;
+   padding: 0;
+}
+#wb_Text3 div
+{
+   text-align: left;
+}
+#wb_Text6 
+{
+   position:absolute;left:21px;top:152px;width:458px;height:23px;z-index:5;
+   background-color: transparent;
+   border: 0px #000000 solid;
+   padding: 0;
+   font-family:tahoma;font-size:27px;
+}
+@media screen and (max-width: 992px)  {
+  #wb_Text6  {
+    font-family:tahoma;font-size:32px;
+  }
+}
+
+#wb_Text6 div
+{
+   text-align: left;
+}
+#wb_Text7 
+{   position:absolute;left:21px;top:197px;width:519px;height:84px;z-index:6;text-align:justify;
+   background-color: transparent;
+   border: 0px #000000 solid;
+   padding: 0;
+   font-family:tahoma;font-size:14px;color:#EEEEEE;
+}
+#wb_Text7 div
+{
+   text-align: left;
+}
+#wb_Text12 
+{
+   background-color: transparent;
+   border: 0px #000000 solid;
+   padding: 0;
+}
+#wb_Text12 div
+{
+   text-align: left;
+}
+#wb_Text13
+{
+   background-color: transparent;
+   border: 0px #000000 solid;
+   padding: 0;
+}
+#wb_Text13 div
+{
+   text-align: left;
+}
+#wb_Text14 
+{
+   background-color: #4bb3a8;
+   border: 0px #000000 solid;
+   padding: 10px;
+}
+#wb_Text14 div
+{
+   text-align: justify;
+       padding: 10px;
+  
+}
+#wb_Text15 
+{
+   background-color: #4bb3a8;
+   border: 0px #000000 solid;
+   padding: 10px;
+}
+#wb_Text15 div
+{
+   text-align: left;
+}
+#wb_Text16
+{
+   background-color: #4bb3a8;
+   border: 0px #000000 solid;
+   padding: 10px;
+}
+#wb_Text16 div
+{
+   text-align: left;
+}
+#wb_Text18 
+{
+   background-color: transparent;
+   border: 0px #000000 solid;
+   padding: 0;
+}
+#wb_Text18 div
+{
+   text-align: left;
+}
+#wb_Text20 
+{
+   background-color: transparent;
+   border: 0px #000000 solid;
+   padding: 0;
+}
+#wb_Text20 div
+{
+   text-align: left;
+}
+#wb_Text22 
+{
+   background-color: transparent;
+   border: 0px #000000 solid;
+   padding: 0;
+}
+#wb_Text22 div
+{
+   text-align: left;
+}
+#wb_Text24 
+{
+   background-color: transparent;
+   border: 0px #000000 solid;
+   padding: 0;
+}
+#wb_Text24 div
+{
+   text-align: left;
+}
+#wb_Text26 
+{
+   background-color: transparent;
+   border: 0px #000000 solid;
+   padding: 0;
+}
+#wb_Text26 div
+{
+   text-align: left;
+}
+#TabMenu1
+{
+   text-align: left;
+   float: left;
+   margin: 0;
+   width: 100%;
+   font-family: Tahoma;
+   font-size: 15px;
+   font-weight: 800;
+   list-style-type: none;
+   padding: 5px 0px 4px 0px;
+}
+#TabMenu1 li
+{
+   float: left;
+}
+#TabMenu1 a:link.active, #TabMenu1 a:visited.active, #TabMenu1 a:hover.active
+{
+   border-bottom: 1px solid #555555;
+   background-color: #555555;
+   color: #EEEEEE;
+   position: relative;
+   font-weight: 800;
+   text-decoration: none;
+}
+#TabMenu1 a:link, #TabMenu1 a:visited
+{
+   padding: 5px 10px 4px 10px;
+   border: 0px solid #555555;
+   background-color: #4bb3a8;
+   color: #EEEEEE;
+   margin-right: 3px;
+   text-decoration: none;
+   border-bottom: none;
+}
+#TabMenu1 a:hover
+{
+   background: #777777;
+   color: #EEEEEE;
+   font-weight: 800;
+   text-decoration: none;
+}
+#Line1
+{
+   color: #CCCCCC;
+   background-color: #CCCCCC;
+   border-width: 0px;
+}
+#Line2
+{
+   color: #CCCCCC;
+   background-color: #CCCCCC;
+   border-width: 0px;
+}
+#Line3
+{
+   color: #CCCCCC;
+   background-color: #CCCCCC;
+   border-width: 0px;
+}
+#Line4
+{
+   color: #CCCCCC;
+   background-color: #CCCCCC;
+   border-width: 0px;
+}
+#Image1
+{
+   border: 0px #000000 solid;
+}
+#wb_CssMenu4 a
+{
+   display: block;
+   margin: 0px 0px 3px 0px;
+   color: #EEEEEE;
+   border: 1px #CCCCCC solid;
+   background-color: #4bb3a8;
+   font-family: Tahoma;
+   font-size: 12px;
+   font-weight: normal;
+   font-style: normal;
+   text-decoration: none;
+   width: 133px;
+   height: 22px;
+   vertical-align: middle;
+   line-height: 22px;
+   text-align: left;
+}
+#wb_CssMenu4 a:hover
+{
+   color: #EEEEEE;
+   background-color: #777777;
+   border: 1px #343434 solid;
+}
+#wb_CssMenu1 a
+{
+   display: block;
+   margin: 0px 0px 3px 0px;
+       color: #EEEEEE;
+   border: 1px #CCCCCC solid;
+   background-color: #4bb3a8;
+   font-family: Tahoma;
+   font-size: 12px;
+   font-weight: normal;
+   font-style: normal;
+   text-decoration: none;
+   width: 133px;
+   height: 22px;
+   vertical-align: middle;
+   line-height: 22px;
+   text-align: left;
+}
+#wb_CssMenu1 a:hover
+{
+   color: #EEEEEE;
+   background-color: #777777;
+   border: 1px #343434 solid;
+}
+#wb_Text19 
+{
+   background-color: #4bb3a8;
+   border: 0px #000000 solid;
+   padding: 4px;
+}
+#wb_Text19 div
+{
+   text-align: left;
+}
+#Image1
+{
+   border: 0px #000000 solid;
+}
+#wb_Form1
+{
+   background-color: #FAFAFA;;
+   border: 0px #000000 solid;
+}
+#Table1
+{
+   border: 0px #000000 solid;
+   background-color: #F7F7FD;
+   border-spacing: 1px;
+}
+#Table1 td
+{
+   padding: 0px 0px 0px 0px;
+}
+#Table1 td div
+{
+   white-space: nowrap;
+}
+#Layer1
+{
+   background-color: #E6E6FA;
+}
+#wb_Form1
+{
+   background-color: transparent;
+   border: 0px #000000 solid;
+}
+#wb_Text1 
+{
+   background-color: transparent;
+   border: 0px #000000 solid;
+   padding: 0;
+}
+#wb_Text1 div
+{
+   text-align: left;
+}
+#wb_Text4 
+{
+   background-color: transparent;
+   border: 0px #000000 solid;
+   padding: 0;
+}
+#wb_Text4 div
+{
+   text-align: left;
+}
+#TextArea1
+{
+   border: 1px #C0C0C0 solid;
+   background-color: #FFFFFF;
+   color :#555555;
+   font-family: Arial;
+   font-size: 13px;
+   text-align: left;
+}
+#wb_Text5 
+{
+   background-color: transparent;
+   border: 0px #000000 solid;
+   padding: 0;
+}
+#wb_Text5 div
+{
+   text-align: left;
+}
+#TextArea2
+{
+   border: 1px #C0C0C0 solid;
+   background-color: #FFFFFF;
+   color :#555555;
+   font-family: Arial;
+   font-size: 13px;
+   text-align: left;
+}
+#Combobox1
+{
+   border: 1px #C0C0C0 solid;
+   background-color: #FFFFFF;
+   color: #555555;
+   font-family: Arial;
+   font-size: 13px;
+}
+#Button1
+{
+   color: #004040;
+   font-family: Arial;
+   font-weight: bold;
+   font-size: 19px;
+}
+#Button2
+{
+   background-color: rgb(89, 155, 179);
+   color: #ffffff;
+   font-family: Arial;
+   font-weight: bold;
+   font-size: 13px;
+}
+#Button4
+{
+   color: #00008B;
+   font-family: Arial;
+   font-weight: bold;
+   font-size: 13px;
+}
+#Button3
+{
+   color: #00008B;
+   font-family: Arial;
+   font-weight: bold;
+   font-size: 15px;
+}
+#Editbox1
+{
+   border: 1px #C0C0C0 solid;
+   background-color: #FFFFFF;
+   color :#555555;
+   font-family: Arial;
+   font-size: 13px;
+   text-align: left;
+   vertical-align: middle;
+}
+#Editbox2
+{
+   border: 1px #C0C0C0 solid;
+   background-color: #FFFFFF;
+   color :#555555;
+   font-family: Arial;
+   font-size: 13px;
+   text-align: left;
+   vertical-align: middle;
+}
+.style2 {
+   font-size: 14px;
+  padding:10px;
+}
+#Combobox2
+{
+   border: 1px #282828 solid;
+   background-color: #FFFFFF;
+   color: #555555;
+   font-family: Arial;
+   font-size: 13px;
+}
+.style1 {color: #EEEEEE;
+background-color: #4bb3a8;}
+#Combobox5
+{
+   border: 1px #000000 solid;
+   background-color: #FFFFFF;
+   color: #555555;
+   font-family: Arial;
+   font-size: 13px;
+}
+#jQueryButton1
+{
+   background-color: rgb(89, 155, 179);
+   color: #ffffff;
+
+}
+#jQueryButton1 .ui-button
+{
+   position: absolute;
+}
+#jQueryButton1 .ui-button-icon-primary
+{
+   left: 14px;
+}
+#jQueryButton1 .ui-button-icon-secondary
+{
+   right: 14px;
+}
+.myButton {
+   -moz-box-shadow: 0px 10px 14px -7px #276873;
+   -webkit-box-shadow: 0px 10px 14px -7px #276873;
+   box-shadow: 0px 10px 14px -7px #276873;
+   background:-webkit-gradient(linear, left top, left bottom, color-stop(0.05, #599bb3), color-stop(1, #408c99));
+   background:-moz-linear-gradient(top, #599bb3 5%, #408c99 100%);
+   background:-webkit-linear-gradient(top, #599bb3 5%, #408c99 100%);
+   background:-o-linear-gradient(top, #599bb3 5%, #408c99 100%);
+   background:-ms-linear-gradient(top, #599bb3 5%, #408c99 100%);
+   background:linear-gradient(to bottom, #599bb3 5%, #408c99 100%);
+   filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#599bb3', endColorstr='#408c99',GradientType=0);
+   background-color:#599bb3;
+   -moz-border-radius:8px;
+   -webkit-border-radius:8px;
+   border-radius:8px;
+   display:inline-block;
+   cursor:pointer;
+   color:#ffffff;
+   font-family:arial;
+   font-size:17px;
+   font-weight:bold;
+   padding:9px 14px;
+   text-decoration:none;
+   text-shadow:0px 1px 0px #3d768a;
+}
+.myButton:hover {
+   background:-webkit-gradient(linear, left top, left bottom, color-stop(0.05, #408c99), color-stop(1, #599bb3));
+   background:-moz-linear-gradient(top, #408c99 5%, #599bb3 100%);
+   background:-webkit-linear-gradient(top, #408c99 5%, #599bb3 100%);
+   background:-o-linear-gradient(top, #408c99 5%, #599bb3 100%);
+   background:-ms-linear-gradient(top, #408c99 5%, #599bb3 100%);
+   background:linear-gradient(to bottom, #408c99 5%, #599bb3 100%);
+   filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#408c99', endColorstr='#599bb3',GradientType=0);
+   background-color:#408c99;
+}
+.myButton:active {
+   position:relative;
+   top:1px;
+}
+#Layer2
+{
+   background-color: #666666;
+}
+
+#wbv_Text1
+{
+   background-color: transparent;
+   border: 0px #000000 solid;
+   padding: 0;
+}
+#wbv_Text1 div
+{
+   text-align: center;
+}
+div.pagination {
+   padding: 3px;
+   margin: 3px;
+}
+
+div.pagination a {
+   padding: 2px 5px 2px 5px;
+   margin: 2px;
+   border: 1px solid #AAAADD;
+
+   text-decoration: none; /* no underline */
+   color: #000099;
+}
+div.pagination a:hover, div.pagination a:active {
+   border: 1px solid #000099;
+
+   color: #000;
+}
+div.pagination span.current {
+   padding: 2px 5px 2px 5px;
+   margin: 2px;
+      border: 1px solid #000099;
+
+      font-weight: bold;
+      background-color: #000099;
+      color: #FFF;
+   }
+   div.pagination span.disabled {
+      padding: 2px 5px 2px 5px;
+      margin: 2px;
+      border: 1px solid #EEE;
+
+      color: #DDD;
+   }

@@ -1,0 +1,8 @@
+ Class=>D
+ Type=>OXA-1
+ Protein=>AAR25029
+ Source=>Escherichia coli
+ Country=>Canada
+ Status=>complete 
+ Nucleotide=>AY458016
+ Nuclelotide Sequence=>
