@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  db:
+    image: mysql:8.0
+    container_name: blad_db
+    environment:
+      MYSQL_ROOT_PASSWORD: root123
+      MYSQL_DATABASE: bladcoin_blad
+      MYSQL_USER: bladcoin_amit
+      MYSQL_PASSWORD: abc12
+    ports:
+      - "3307:3306"
+    volumes:
+      - blad_db_data:/var/lib/mysql
+      - ./public_html/database_files/blad_correct.sql:/docker-entrypoint-initdb.d/blad_correct.sql
+
+  web:
+    build: .
+    container_name: blad_web
+    ports:
+      - "8282:80"
+    volumes:
+      - ./public_html:/var/www/html
+    environment:
+      DB_HOST: db
+    depends_on:
+      - db
+
+volumes:
+  blad_db_data:
